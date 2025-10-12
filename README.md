@@ -12,7 +12,7 @@ The script shows the full flow:
 ## Prerequisites
 
 * Node.js v12+ (preferably v14 or newer)
-* No external packages required (uses Node's built-in `crypto`)
+* No external packages required (uses Node js built-in `crypto`)
 
 ---
 
